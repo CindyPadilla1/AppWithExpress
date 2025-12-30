@@ -1,0 +1,16 @@
+<h2 class="mb-3">Library Patrons</h2>
+<table class="table table-bordered">
+    <tbody>
+    {{#each patrons}}
+        <tr>
+            <td>
+                <a href="/patrons/{{id}}" class="text-decoration-none">
+                    {{name}}
+                </a>
+            </td>
+        </tr>
+    {{/each}}
+    </tbody>
+</table>
+
+

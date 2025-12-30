@@ -1,0 +1,15 @@
+<h2 class="mb-3">{{patron.name}}'s Checked Out Books</h2>
+
+{{#if patronBooks.length}}
+    <ul class="list-group">
+        {{#each patronBooks}}
+            <li class="list-group-item">
+                {{title}} by {{author}}
+            </li>
+        {{/each}}
+    </ul>
+{{else}}
+    <p>No books checked out.</p>
+{{/if}}
+
+<a href="/patrons" class="btn btn-primary mt-3">Back to Patrons</a>

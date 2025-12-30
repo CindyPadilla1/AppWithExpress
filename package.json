@@ -1,0 +1,16 @@
+{
+  "name": "HWWithExpress",
+  "version": "1.0.0",
+  "description": "",
+  "main": "appWController.js",
+  "scripts": {
+    "start": "node appWController.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true,
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.1",
+    "handlebars": "^4.7.8"
+  }
+}
